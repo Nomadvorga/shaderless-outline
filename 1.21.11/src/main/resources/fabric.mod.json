@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "shaderless_outline",
+	"version": "${version}",
+	"name": "Shaderless Outline",
+	"description": "Replaces vanilla glowing post-processing with a fast configurable geometric outline.",
+	"authors": [
+		"Codex"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.codex.shaderlessoutline.ShaderlessOutlineClient"
+		],
+		"modmenu": [
+			"dev.codex.shaderlessoutline.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "shaderless_outline.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": ">=17.0.0"
+	}
+}
